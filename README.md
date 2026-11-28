@@ -1,5 +1,5 @@
 # Demand-Forecasting-Dataset
-This dataset contains simulated retail demand data designed for time-series forecasting and supply chain analytics. It captures daily operations at a store–product level, including demand, pricing, inventory, and external factors. The dataset contains 76,000 records and 16 features.
+This dataset contains simulated retail demand data designed for time-series forecasting and supply chain analytics. It captures daily operations at a store–product level, including demand, pricing, inventory, and external factors. The dataset contains total 76,000 records.
 | Column Name | Description |
 |-------------|-------------|
 | Date | Transaction date |
