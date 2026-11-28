@@ -18,3 +18,5 @@ This dataset contains simulated retail demand data designed for time-series fore
 | Seasonality | Seasonal pattern indicator (e.g., Holiday, Off-season) |
 | Epidemic | External disruption indicator (0 = No, 1 = Yes) |
 | Demand | Target variable representing customer demand (units) |
+
+Dataset source: https://www.kaggle.com/datasets/raminhuseyn/demand-forecasting-dataset
